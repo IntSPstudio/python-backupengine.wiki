@@ -1,6 +1,4 @@
-![](http://intspstudio.weebly.com/uploads/9/0/0/6/90060087/03-11-2016-backupengine_orig.png)
-
-
+![](http://i.imgur.com/fJNPaTc.png)
 
 ***Windows sample setup***
 ```
